@@ -1,0 +1,78 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #EBEBEB;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: "inter";
+    background-color: #FFFFFF;
+    position: relative;
+    border-radius: 8px;
+}
+.nc {
+    width: 678px;
+    height: 230px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.guy {
+    width: 150px;
+    height: 150px;
+    border-radius: 9999px;
+    object-fit: cover;
+    border: solid 5px #E3E3E3;
+    position: absolute;
+    top: 150px;
+}
+h1 {
+    color: white;
+    position: absolute;
+    background-color: #3A3A3AB2;
+    padding: 10px;
+    border-radius: 8px;
+    top: 130px;
+    left: 28px;
+    font-weight: 900;
+}
+.online {
+    position: absolute;
+    left: 373px;
+    top: 255px;
+}
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+.barorange {
+    width: 74%;
+    height: 31px;
+    border-radius: 99999px;
+    background-color: #E0A863;
+    position: absolute;
+    top: 535px;
+    left: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    
+}
+.bargrise {
+    width: 80%;
+    height: 37px;
+    background-color: #939393;
+    border-radius: 99999px;
+}
+.travel {
+    color: #939393;
+    font-weight: 500;
+    font-size: 24px;
+}
